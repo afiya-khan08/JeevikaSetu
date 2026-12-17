@@ -1,7 +1,9 @@
 # JeevikaSetu
 
+**Live Demo:** [https://jeevikasetu.vercel.app](https://jeevikasetu.vercel.app)
+
 ## Overview
-A multilingual, voice-powered livelihood assessment platform built under the PM-AJAY initiative (SIH26097) to make beneficiary data collection, skill-to-opportunity matching, and livelihood guidance more accessible and inclusive[cite: 1].
+A multilingual, voice-powered livelihood assessment platform built under the PM-AJAY initiative (SIH26097) to make beneficiary data collection, skill-to-opportunity matching, and livelihood guidance more accessible and inclusive.
 
 ---
 
@@ -25,16 +27,16 @@ graph LR
 ---
 
 ## Features
-* **Voice-First Assessment:** Captures user details (education, skills, interests, and location) through voice input instead of lengthy forms[cite: 1].
-* **Personalized Opportunity Matching:** Connects users with relevant jobs, training programs, apprenticeships, and enterprise opportunities[cite: 1].
-* **Livelihood Guidance & Skill Gaps:** Supports career pathways, skill-gap identification, and government scheme discovery[cite: 1].
-* **Multilingual & Location-Aware:** Designed for regional languages and local opportunities[cite: 1].
+* **Voice-First Assessment:** Captures user details (education, skills, interests, and location) through voice input instead of lengthy forms.
+* **Personalized Opportunity Matching:** Connects users with relevant jobs, training programs, apprenticeships, and enterprise opportunities.
+* **Livelihood Guidance & Skill Gaps:** Supports career pathways, skill-gap identification, and government scheme discovery.
+* **Multilingual & Location-Aware:** Designed for regional languages and local opportunities.
 
 ---
 
 ## Tech Stack
-* **UI / Frontend:** Figma Make, Voice Assessment (UI), Multilingual UI (i18n — in progress)[cite: 1]
-* **Backend & Database:** Firebase, Cloud Firestore, Firebase SDK *(also noted in feasibility: Supabase + PostgreSQL)*[cite: 1]
+* **UI / Frontend:** Figma Make, Voice Assessment (UI), Multilingual UI (i18n — in progress)
+* **Backend & Database:** Firebase, Cloud Firestore, Firebase SDK *(also noted in feasibility: Supabase + PostgreSQL)*
 
 ---
 
@@ -60,5 +62,5 @@ graph LR
 ---
 
 ## Notes
-* Early-stage prototype built for Smart India Hackathon 2026 (Problem ID: `SIH26097`, Team: `BugVengerss`)[cite: 1].
-* Current prototype uses dummy/demo opportunity records for concept demonstration, with full development and verified real-data integration planned ahead[cite: 1].
+* Early-stage prototype built for Smart India Hackathon 2026 (Problem ID: `SIH26097`, Team: `BugVengerss`).
+* Current prototype uses dummy/demo opportunity records for concept demonstration, with full development and verified real-data integration planned ahead.
